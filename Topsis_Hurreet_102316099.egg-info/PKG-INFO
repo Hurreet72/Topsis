@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: Topsis-Hurreet-102316099
+Version: 1.0.0
+Summary: TOPSIS Implementation
+Author: Hurreet Kaur
+Requires-Dist: pandas
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary
